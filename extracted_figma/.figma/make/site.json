@@ -1,0 +1,10 @@
+{
+  "description": "An interactive Slugterra-themed cybersecurity portfolio and blog for showcasing security research, projects, and field notes, with tools for private content management.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

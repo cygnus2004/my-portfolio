@@ -1,0 +1,11 @@
+{
+  "title": "Lakshya Samay Singh // Cybersecurity Portfolio",
+  "description": "Portfolio of Lakshya Samay Singh — Cybersecurity student at NFSU Gandhinagar focused on cloud identity threat detection and web vulnerability assessment.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
